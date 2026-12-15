@@ -113,12 +113,6 @@ Skills I wrote include `/go` (newest plan → subagents in a fresh worktree), `r
 
 ## 📈 GitHub activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/grillermo/grillermo/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/grillermo/grillermo/output/github-snake.svg">
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/grillermo/grillermo/output/github-snake.svg">
-</picture>
-
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=grillermo&theme=transparent&hide_border=true&ring=B33A3A&fire=E0892E&currStreakLabel=B33A3A" alt="Streak stats" height="165"></div>
 
