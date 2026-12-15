@@ -114,7 +114,8 @@ Skills I wrote include `/go` (newest plan → subagents in a fresh worktree), `r
 ## 📈 GitHub activity
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=grillermo&theme=transparent&hide_border=true&ring=B33A3A&fire=E0892E&currStreakLabel=B33A3A" alt="Streak stats" height="165"></div>
+  <img src="https://streak-stats.demolab.com/?user=grillermo&theme=transparent&hide_border=true&ring=B33A3A&fire=E0892E&currStreakLabel=B33A3A" alt="Streak stats" height="165">
+</div>
 
 ## 🤝 Let's work together
 
